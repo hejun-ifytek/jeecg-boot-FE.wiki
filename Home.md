@@ -9,10 +9,7 @@ onEnd倒计时结束触发函数
 #### 2.AvatarList:显示头像群并支持tip，用法参考src\views\Home.vue（如下图）
 ![输入图片说明](https://static.oschina.net/uploads/img/201904/12181253_O0Xi.png "在这里输入图片标题")
 #### 3.chart包:存放各种图表相关的组件,条形图柱形图折线图等等 具体用法参考首页
-#### 4.countDown包:一个倒计时组件，用法参考home页,简单描述,该组件有3个属性,
-target(时间/毫秒数)必填，
-format(function,该方法接收一个毫秒数的参数,用于格式化显示当前倒计时时间)非必填,
-onEnd倒计时结束触发函数
+#### 4.countDown包:一个倒计时组件，用法参考home页,简单描述,该组件有3个属性,target(时间/毫秒数)必填，format(function,该方法接收一个毫秒数的参数,用于格式化显示当前倒计时时间)非必填,onEnd倒计时结束触发函数
 ![输入图片说明](https://static.oschina.net/uploads/img/201904/12182046_mwqJ.png "在这里输入图片标题")
 #### 5.dict包：数据字典专用，用法参考文件夹下readme文件
 #### 6.Ellipsis包：字符串截取组件,可以指定字符串的显示长度,并将全部内容显示到tip中,简单使用参考src\views\system\PermissionList.vue
