@@ -159,7 +159,7 @@ this.$refs.superQueryModal.show();
 # Modal弹框实现最大化功能  
 
 1.定义modal的宽度：
-```vue
+```js
   <a-modal
     :width="modalWidth"
     
