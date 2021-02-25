@@ -154,7 +154,7 @@ this.$refs.superQueryModal.show();
 1.组件带有v-model的使用方法
 ```vue
 <j-ellipsis :value="text"/>
-
+```
 
 # Modal弹框实现最大化功能  
 
